@@ -239,7 +239,7 @@ Luego descomprime el archivo y entra a la carpeta del proyecto.
 Ejecuta en la terminal:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/bulacia-yoel/fraction-calculator
 ```
 
 Luego entra a la carpeta:
@@ -247,15 +247,6 @@ Luego entra a la carpeta:
 ```bash
 cd fraction-calculator
 ```
-
-Ejemplo:
-
-```bash
-git clone https://github.com/tu-usuario/fraction-calculator.git
-cd fraction-calculator
-```
-
-> Cambia `tu-usuario` por tu usuario real de GitHub.
 
 # 🐧 Ejecución en Linux
 
