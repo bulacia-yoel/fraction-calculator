@@ -1,0 +1,8 @@
+# This project does not require external Python packages.
+# It uses only standard Python libraries:
+# - tkinter
+# - unittest
+#
+# Note:
+# On some Linux distributions, Tkinter must be installed with:
+# sudo apt install python3-tk
